@@ -1,0 +1,384 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "tab.dashboard" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dashboard" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Dashboard" } }
+      }
+    },
+    "tab.keywords" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keywords" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Keywords" } }
+      }
+    },
+    "tab.projects" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekte" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Projects" } }
+      }
+    },
+    "tab.research" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Research" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Research" } }
+      }
+    },
+    "tab.settings" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einstellungen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Settings" } }
+      }
+    },
+    "onboarding.track.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rankings verfolgen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Track Your Rankings" } }
+      }
+    },
+    "onboarding.track.message" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Überwache deine Keyword-Positionen täglich auf Desktop und Mobile – mit historischen Daten und Trends." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Monitor your keyword positions daily across desktop and mobile with historical data and trends." } }
+      }
+    },
+    "onboarding.research.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keywords recherchieren" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Research Keywords" } }
+      }
+    },
+    "onboarding.research.message" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Entdecke neue Keyword-Ideen, analysiere Trends und erhalte KI-gestützte Insights für deine Content-Strategie." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Discover new keyword ideas, analyze trends, and get AI-powered insights for your content strategy." } }
+      }
+    },
+    "onboarding.dominate.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die SERPs dominieren" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Dominate the SERPs" } }
+      }
+    },
+    "onboarding.dominate.message" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vergleiche Konkurrenten, messe Share of Voice und optimiere deine Sichtbarkeit mit professionellen Tools." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Compare competitors, measure share of voice, and optimize your visibility with professional-grade tools." } }
+      }
+    },
+    "onboarding.getStarted" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Loslegen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Get Started" } }
+      }
+    },
+    "onboarding.next" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Weiter" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Next" } }
+      }
+    },
+    "onboarding.skip" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Überspringen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Skip" } }
+      }
+    },
+    "dashboard.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dashboard" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Dashboard" } }
+      }
+    },
+    "dashboard.greeting" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Willkommen zurück" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Welcome back" } }
+      }
+    },
+    "dashboard.overview" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Deine SEO-Übersicht" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Your SEO Overview" } }
+      }
+    },
+    "dashboard.keywords" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keywords" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Keywords" } }
+      }
+    },
+    "dashboard.projects" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekte" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Projects" } }
+      }
+    },
+    "dashboard.refresh" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle Rankings aktualisieren" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Refresh all rankings" } }
+      }
+    },
+    "dashboard.rankingTrend" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ranking-Trend" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Ranking Trend" } }
+      }
+    },
+    "dashboard.topMovers" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Top Movers" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Top Movers" } }
+      }
+    },
+    "dashboard.noMovers" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Ranking-Änderungen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No ranking changes" } }
+      }
+    },
+    "dashboard.recentActivity" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Letzte Aktivität" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Recent Activity" } }
+      }
+    },
+    "metric.avgPosition" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ø Position" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Avg. Position" } }
+      }
+    },
+    "metric.visibility" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sichtbarkeit" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Visibility" } }
+      }
+    },
+    "metric.traffic" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Geschätzter Traffic" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Est. Traffic" } }
+      }
+    },
+    "metric.movers" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bewegungen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Movers" } }
+      }
+    },
+    "metric.moversSubtitle" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verbessert / Verschlechtert" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Improved / Declined" } }
+      }
+    },
+    "period.week" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "7T" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "7D" } }
+      }
+    },
+    "period.month" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "30T" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "30D" } }
+      }
+    },
+    "period.quarter" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "90T" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "90D" } }
+      }
+    },
+    "keywords.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keywords" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Keywords" } }
+      }
+    },
+    "keywords.search" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keywords suchen…" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Search keywords…" } }
+      }
+    },
+    "keywords.add" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keyword hinzufügen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Add Keyword" } }
+      }
+    },
+    "keywords.bulkImport" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bulk-Import" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Bulk Import" } }
+      }
+    },
+    "keywords.empty.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Keywords" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No Keywords" } }
+      }
+    },
+    "keywords.empty.message" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Füge dein erstes Keyword hinzu, um mit dem Tracking zu beginnen." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Add your first keyword to start tracking." } }
+      }
+    },
+    "keywords.tracked" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Tracking aktiv" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Tracking enabled" } }
+      }
+    },
+    "action.cancel" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Cancel" } }
+      }
+    },
+    "action.save" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Speichern" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Save" } }
+      }
+    },
+    "action.done" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fertig" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Done" } }
+      }
+    },
+    "action.delete" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete" } }
+      }
+    },
+    "action.edit" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bearbeiten" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Edit" } }
+      }
+    },
+    "action.refresh" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisieren" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Refresh" } }
+      }
+    },
+    "action.export" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Exportieren" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Export" } }
+      }
+    },
+    "action.exportCSV" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Als CSV exportieren" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Export as CSV" } }
+      }
+    },
+    "action.exportReport" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bericht exportieren" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Export Report" } }
+      }
+    },
+    "device.desktop" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Desktop" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Desktop" } }
+      }
+    },
+    "device.mobile" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mobile" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Mobile" } }
+      }
+    },
+    "difficulty.easy" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einfach" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Easy" } }
+      }
+    },
+    "difficulty.medium" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mittel" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Medium" } }
+      }
+    },
+    "difficulty.hard" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schwer" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Hard" } }
+      }
+    },
+    "difficulty.veryHard" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sehr schwer" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Very Hard" } }
+      }
+    },
+    "settings.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einstellungen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Settings" } }
+      }
+    },
+    "settings.general" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Allgemein" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "General" } }
+      }
+    },
+    "settings.offlineMode" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Offline-Modus" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Offline Mode" } }
+      }
+    },
+    "projects.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekte" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Projects" } }
+      }
+    },
+    "research.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Research" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Research" } }
+      }
+    },
+    "chart.noData" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Daten" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No Data" } }
+      }
+    },
+    "chart.noDataMessage" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Noch keine Ranking-Daten vorhanden." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No ranking data available yet." } }
+      }
+    },
+    "error.networkUnavailable" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Netzwerk nicht verfügbar" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Network unavailable" } }
+      }
+    },
+    "error.apiKeyMissing" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "API-Schlüssel fehlt" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "API key missing" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
