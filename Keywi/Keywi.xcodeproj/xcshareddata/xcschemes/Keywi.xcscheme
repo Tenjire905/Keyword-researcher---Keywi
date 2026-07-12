@@ -3,13 +3,13 @@
    <BuildAction parallelizeBuildables="YES" buildImplicitDependencies="YES">
       <BuildActionEntries>
          <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES" buildForArchiving="YES" buildForAnalyzing="YES">
-            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="ACBEE57BEC6F4D2DB40523DA" BuildableName="Keywi.app" BlueprintName="Keywi" ReferencedContainer="container:Keywi.xcodeproj"/>
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="FC2347E687EB450BAB3721DF" BuildableName="Keywi.app" BlueprintName="Keywi" ReferencedContainer="container:Keywi.xcodeproj"/>
          </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
    <LaunchAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" launchStyle="0">
       <BuildableProductRunnable runnableDebuggingMode="0">
-         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="ACBEE57BEC6F4D2DB40523DA" BuildableName="Keywi.app" BlueprintName="Keywi" ReferencedContainer="container:Keywi.xcodeproj"/>
+         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="FC2347E687EB450BAB3721DF" BuildableName="Keywi.app" BlueprintName="Keywi" ReferencedContainer="container:Keywi.xcodeproj"/>
       </BuildableProductRunnable>
    </LaunchAction>
 </Scheme>

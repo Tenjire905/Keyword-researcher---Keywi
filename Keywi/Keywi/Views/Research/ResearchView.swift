@@ -8,6 +8,7 @@ struct ResearchView: View {
     @State private var generatedIdeas: [KeywordIdea] = []
     @State private var isGenerating = false
     @State private var selectedSource: IdeaSource?
+    @State private var showContentBrief = false
 
     private let rankingService: RankingServiceProtocol = MockRankingService.shared
 
@@ -26,13 +27,47 @@ struct ResearchView: View {
                     }
 
                     trendSection
+                    toolsSection
                     contentBriefSection
                 }
                 .padding()
             }
             .background(KeywiTheme.background)
             .navigationTitle("research.title")
+            .sheet(isPresented: $showContentBrief) {
+                ContentBriefView()
+            }
         }
+    }
+
+    private var toolsSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text("research.tools")
+                .font(.headline)
+
+            NavigationLink {
+                CompetitorGapView()
+            } label: {
+                HStack {
+                    Image(systemName: "person.2.fill")
+                        .foregroundStyle(KeywiTheme.teal)
+                        .frame(width: 32)
+                    VStack(alignment: .leading) {
+                        Text("gap.title")
+                            .font(.subheadline.weight(.medium))
+                        Text("gap.subtitle")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                    }
+                    Spacer()
+                    Image(systemName: "chevron.right")
+                        .font(.caption)
+                        .foregroundStyle(.tertiary)
+                }
+            }
+            .buttonStyle(.plain)
+        }
+        .keywiCard()
     }
 
     private var generatorSection: some View {
@@ -151,6 +186,7 @@ struct ResearchView: View {
                 .foregroundStyle(.secondary)
 
             Button {
+                showContentBrief = true
                 HapticService.impact(.medium)
             } label: {
                 Label("research.generateBrief", systemImage: "sparkles")

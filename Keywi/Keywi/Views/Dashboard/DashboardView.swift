@@ -73,6 +73,14 @@ struct DashboardView: View {
             .background(KeywiTheme.background)
             .navigationTitle("dashboard.title")
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    NavigationLink {
+                        ReportsView()
+                    } label: {
+                        Image(systemName: "doc.richtext")
+                    }
+                    .accessibilityLabel(String(localized: "reports.title"))
+                }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
                         Task { await refreshAll() }

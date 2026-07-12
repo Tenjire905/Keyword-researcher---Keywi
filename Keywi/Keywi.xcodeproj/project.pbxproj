@@ -5,270 +5,298 @@
 	objectVersion = 56;
 	objects = {
 /* Begin PBXBuildFile section */
-		4F7FAD6F4E654DE8ABF67351 /* KeywiWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88F37F95D65D47EF86FA973A /* KeywiWidget.swift */; };
-		9870BC5A3148420ABC20F9F6 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F218245C23744483AA53D295 /* MainTabView.swift */; };
-		2122DC61BDBC414994A2B3FB /* ChartViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 349119C4E8BA4A7BAF91958F /* ChartViews.swift */; };
-		8A3BBEB6FD3E43CABED28821 /* ResearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FCD41C2DE3D45D5982DD748 /* ResearchView.swift */; };
-		E55A0A2BBA984B6AAB3A3E95 /* ProjectListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14E122B32DD94212B199D750 /* ProjectListView.swift */; };
-		757445AFF04C42B79A20AB2C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B6EDB03FA894E34856AB900 /* SettingsView.swift */; };
-		81A5DF96A62940BFABA27955 /* AddKeywordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B2243A03C14C57AE7B85E8 /* AddKeywordView.swift */; };
-		4EEB237C47E646BB83E32C25 /* KeywordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11DF5EC4FF7E4CEDB9E16262 /* KeywordDetailView.swift */; };
-		7606A265DF254F77B3FE9016 /* KeywordListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E005877E330E4F2BBD4CFC65 /* KeywordListView.swift */; };
-		8696B7D2F1C640F598E41E8F /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA48E7F960E045088FA1324E /* DashboardView.swift */; };
-		B3C8D8B8C5A94B258F86A625 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C428205B052463CAA5475F2 /* OnboardingView.swift */; };
-		7C04149C3FFB445BA821B49B /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18BCAFDDB7F042A7906B33F9 /* Extensions.swift */; };
-		75CE9B1D47FB4C6EA28C90F4 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BB767F5107E4E1DA4A5B163 /* SharedComponents.swift */; };
-		7A934848501747CFA50B38C3 /* KeywiTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14436FAC20E544B083DC3355 /* KeywiTheme.swift */; };
-		702BB14132A24158BEEED8A0 /* Competitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BAE049F42C848CC93C4E142 /* Competitor.swift */; };
-		951C0AAA779741398FA2C7F3 /* Keyword.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B5B1FE23E2344D5891EBDA0 /* Keyword.swift */; };
-		9B9FC83966E8470998509E52 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F7AD9AAA8EC4BE291CFCCD0 /* Project.swift */; };
-		B4C20A4787A14C16BEDE8157 /* RankingRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B266E59521042F0B8813138 /* RankingRecord.swift */; };
-		DA8F451617914E4FB7B184FB /* ResearchIdea.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373D9B6F525749C38CA2664F /* ResearchIdea.swift */; };
-		01AA3993833B45A7A815E7D3 /* Tag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1733E1264EF84694B082DA82 /* Tag.swift */; };
-		B86AB1299D8C42ACA642AFAD /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ADC48E28EC846428A8B1422 /* AppState.swift */; };
-		E9501BBE3D4848C598D0D4D9 /* KeywiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C310BEE40F0340DA9541DBC5 /* KeywiApp.swift */; };
-		116562D06903426CBF16494A /* DataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63DD7C240DE84C0BB87B0D91 /* DataSeeder.swift */; };
-		9D57D0BD115F42D5AFE95EB0 /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D880DF0C73464E4A87FA2075 /* ExportService.swift */; };
-		04D2C7EB37B84DE8A57D2785 /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1E705AF4D240CD991508D1 /* HapticService.swift */; };
-		F6926D1026984D0A93814840 /* MockRankingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54964143AB20477A82ADA978 /* MockRankingService.swift */; };
-		676355816189441C951482D2 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A112C5CC827452589CC44DF /* NotificationService.swift */; };
-		CF4911160B4542E6BA63EB8D /* RankingServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D3A3DBEE87143C79B58AE06 /* RankingServiceProtocol.swift */; };
-		ED5CA55663A346CC9478B0A1 /* TrackingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95B9FC2B1F5B4F649F13DB4C /* TrackingService.swift */; };
-		30F51C403589421180B35AE1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7BB744254E40402EB51B0747 /* Assets.xcassets */; };
-		CC7706A0109946B69D86FF9A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 578A1629AE1E4ECD990B160B /* Localizable.xcstrings */; };
-		C5BFD6E0CB0A418192C53360 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5894A32916EF43059A4F16B2 /* PrivacyInfo.xcprivacy */; };
-		135C34E1F4A640BA91B8A5F1 /* KeywiWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AD2D9F7E2A12429C9B942834 /* KeywiWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		ABD34EE2729E42CDA1494BDA /* KeywiWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD2E05A7334F4E39BC2524A1 /* KeywiWidget.swift */; };
+		A8B4B014CB3D40F0B20EF74B /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5619D52C22E44A185EBD062 /* MainTabView.swift */; };
+		8DE805720ED64E5DAEC729A5 /* ChartViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8347C28D3AE844AE9BF4F90B /* ChartViews.swift */; };
+		D6DF0E8A5D784957BE67F92A /* CompetitorGapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204FFF69B191410BA71508C5 /* CompetitorGapView.swift */; };
+		6CD89D170D1C4932B5C748FA /* ContentBriefView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1265A5E3EFC34F71A560EA1F /* ContentBriefView.swift */; };
+		3D707EF0CEC24BE592479B96 /* ResearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B095B90E92214E4F8F4BFD38 /* ResearchView.swift */; };
+		90173A3DE7B64BB1AEF2FB31 /* ProjectListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFE36BDC1DCF460790678E75 /* ProjectListView.swift */; };
+		E5C401F13D08442FAE738C03 /* LiveActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BEBA7E47EC94F6AB339027E /* LiveActivityView.swift */; };
+		49762E4847E34B63B0AF1287 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A56E4B9C74224DFFA9C651BB /* SettingsView.swift */; };
+		EC8C85987EEA4037AE010EC2 /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DA1719E9DC14A3D96D6BC6C /* ReportsView.swift */; };
+		1C77C61826F046F4967EEE62 /* AddKeywordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96AB9A5D16D941A78FCC16B9 /* AddKeywordView.swift */; };
+		5F81396E3B4B4E20AAB3996B /* KeywordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E460BAAA97914C1383A386A3 /* KeywordDetailView.swift */; };
+		F14365B1E64A4196827DEE71 /* KeywordListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7672A7B1B4B44CAA9A135FF /* KeywordListView.swift */; };
+		EC5E026CB7824780B9EE2125 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0972C4C24EB843F2B281FF1C /* DashboardView.swift */; };
+		60E11763E4714671966E851D /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55C10A291F5C40F5B14493D7 /* OnboardingView.swift */; };
+		CC2E8B92512047A8AB902108 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DA151BC1DA44B57B51F2447 /* Extensions.swift */; };
+		455A3873395E4F9ABBDBE11B /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97820E22D485494E807A8CFC /* SharedComponents.swift */; };
+		8827FBABCB15423A9DFF4903 /* KeywiTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE5BC4816F54718B3C385A1 /* KeywiTheme.swift */; };
+		FEDBE6189F834E748EE2C785 /* Competitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449A7AAD7F44472BBE67C77F /* Competitor.swift */; };
+		4E0848CF4C0A4FD8B0004FB4 /* Keyword.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6884561CDDC4AE9AB26C1FB /* Keyword.swift */; };
+		1688D68EEBB846808C05F10C /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = D32442E2C42848CAB1D638C5 /* Project.swift */; };
+		DAA7D9C4AECE405CB6FA4841 /* RankingRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 665783F6D68242CB90144C49 /* RankingRecord.swift */; };
+		A2A19746C61B4B7F861DF6B3 /* ResearchIdea.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D053C7F2D03466DB512A309 /* ResearchIdea.swift */; };
+		A5AFEB72F20042419F864A1C /* Tag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A79D9095AAC4F598183364F /* Tag.swift */; };
+		0E296A381E264654B3A0FB64 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D18386251EB4C7D9D05849F /* AppState.swift */; };
+		B888188E03CF4C2194158122 /* KeywiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9D11BDB80CD43F9831AD503 /* KeywiApp.swift */; };
+		2A3878A186574CA6BA9DD184 /* DataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55481448B30E431BA86E1EBD /* DataSeeder.swift */; };
+		5309D24D20A74883A7F2CD39 /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 867D58C5E6FE4BA2AC879F77 /* ExportService.swift */; };
+		944E10F315174FDAAA902845 /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E046EFB639EB46C196D0E7CB /* HapticService.swift */; };
+		08F6EC2B17DC492F86D61D97 /* MockRankingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 660F8C91A0E143C5856060DA /* MockRankingService.swift */; };
+		C77330202B344FCEB9AAF821 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 615632E5A661428296F08509 /* NotificationService.swift */; };
+		8F4C8AC6BCC94BB2B4EC0753 /* RankingServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF54C0E95B6E42FC8ED4CA45 /* RankingServiceProtocol.swift */; };
+		8A64EBBBF91E4B08A50EE179 /* TrackingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6292C9A47F41168A2E0B41 /* TrackingService.swift */; };
+		A7D4FC93782A49979A1A724A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 541F33815DD34C2481B88A45 /* Assets.xcassets */; };
+		7D974E8414074946AABD2A53 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 2443A8739B4A464C9AD14DFB /* Localizable.xcstrings */; };
+		3ACC5DA810F141459E7DDB68 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F64AB862E28E487DBBE9FC3B /* PrivacyInfo.xcprivacy */; };
+		CC4873A5F77F43E99709D418 /* KeywiWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C822BAD8DB0A4AE7A30B0FB9 /* KeywiWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 /* Begin PBXFileReference section */
-		30072FCE45CF4FCEBB7E803E /* Keywi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Keywi.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		AD2D9F7E2A12429C9B942834 /* KeywiWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = KeywiWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		88F37F95D65D47EF86FA973A /* KeywiWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywiWidget.swift; sourceTree = "<group>"; };
-		F218245C23744483AA53D295 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
-		349119C4E8BA4A7BAF91958F /* ChartViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartViews.swift; sourceTree = "<group>"; };
-		2FCD41C2DE3D45D5982DD748 /* ResearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResearchView.swift; sourceTree = "<group>"; };
-		14E122B32DD94212B199D750 /* ProjectListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectListView.swift; sourceTree = "<group>"; };
-		6B6EDB03FA894E34856AB900 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
-		84B2243A03C14C57AE7B85E8 /* AddKeywordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddKeywordView.swift; sourceTree = "<group>"; };
-		11DF5EC4FF7E4CEDB9E16262 /* KeywordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywordDetailView.swift; sourceTree = "<group>"; };
-		E005877E330E4F2BBD4CFC65 /* KeywordListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywordListView.swift; sourceTree = "<group>"; };
-		AA48E7F960E045088FA1324E /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
-		7C428205B052463CAA5475F2 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
-		18BCAFDDB7F042A7906B33F9 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
-		8BB767F5107E4E1DA4A5B163 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
-		14436FAC20E544B083DC3355 /* KeywiTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywiTheme.swift; sourceTree = "<group>"; };
-		6BAE049F42C848CC93C4E142 /* Competitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Competitor.swift; sourceTree = "<group>"; };
-		7B5B1FE23E2344D5891EBDA0 /* Keyword.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keyword.swift; sourceTree = "<group>"; };
-		5F7AD9AAA8EC4BE291CFCCD0 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
-		7B266E59521042F0B8813138 /* RankingRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankingRecord.swift; sourceTree = "<group>"; };
-		373D9B6F525749C38CA2664F /* ResearchIdea.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResearchIdea.swift; sourceTree = "<group>"; };
-		1733E1264EF84694B082DA82 /* Tag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tag.swift; sourceTree = "<group>"; };
-		2ADC48E28EC846428A8B1422 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
-		C310BEE40F0340DA9541DBC5 /* KeywiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywiApp.swift; sourceTree = "<group>"; };
-		63DD7C240DE84C0BB87B0D91 /* DataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataSeeder.swift; sourceTree = "<group>"; };
-		D880DF0C73464E4A87FA2075 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
-		AA1E705AF4D240CD991508D1 /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
-		54964143AB20477A82ADA978 /* MockRankingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockRankingService.swift; sourceTree = "<group>"; };
-		0A112C5CC827452589CC44DF /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
-		7D3A3DBEE87143C79B58AE06 /* RankingServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankingServiceProtocol.swift; sourceTree = "<group>"; };
-		95B9FC2B1F5B4F649F13DB4C /* TrackingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingService.swift; sourceTree = "<group>"; };
-		7BB744254E40402EB51B0747 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		578A1629AE1E4ECD990B160B /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
-		5894A32916EF43059A4F16B2 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3A5F77C27CF7493F87658439 /* Keywi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Keywi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C822BAD8DB0A4AE7A30B0FB9 /* KeywiWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = KeywiWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD2E05A7334F4E39BC2524A1 /* KeywiWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywiWidget.swift; sourceTree = "<group>"; };
+		B5619D52C22E44A185EBD062 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		8347C28D3AE844AE9BF4F90B /* ChartViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartViews.swift; sourceTree = "<group>"; };
+		204FFF69B191410BA71508C5 /* CompetitorGapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompetitorGapView.swift; sourceTree = "<group>"; };
+		1265A5E3EFC34F71A560EA1F /* ContentBriefView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentBriefView.swift; sourceTree = "<group>"; };
+		B095B90E92214E4F8F4BFD38 /* ResearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResearchView.swift; sourceTree = "<group>"; };
+		BFE36BDC1DCF460790678E75 /* ProjectListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectListView.swift; sourceTree = "<group>"; };
+		0BEBA7E47EC94F6AB339027E /* LiveActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityView.swift; sourceTree = "<group>"; };
+		A56E4B9C74224DFFA9C651BB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1DA1719E9DC14A3D96D6BC6C /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		96AB9A5D16D941A78FCC16B9 /* AddKeywordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddKeywordView.swift; sourceTree = "<group>"; };
+		E460BAAA97914C1383A386A3 /* KeywordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywordDetailView.swift; sourceTree = "<group>"; };
+		B7672A7B1B4B44CAA9A135FF /* KeywordListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywordListView.swift; sourceTree = "<group>"; };
+		0972C4C24EB843F2B281FF1C /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		55C10A291F5C40F5B14493D7 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		5DA151BC1DA44B57B51F2447 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		97820E22D485494E807A8CFC /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		9CE5BC4816F54718B3C385A1 /* KeywiTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywiTheme.swift; sourceTree = "<group>"; };
+		449A7AAD7F44472BBE67C77F /* Competitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Competitor.swift; sourceTree = "<group>"; };
+		B6884561CDDC4AE9AB26C1FB /* Keyword.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keyword.swift; sourceTree = "<group>"; };
+		D32442E2C42848CAB1D638C5 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		665783F6D68242CB90144C49 /* RankingRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankingRecord.swift; sourceTree = "<group>"; };
+		2D053C7F2D03466DB512A309 /* ResearchIdea.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResearchIdea.swift; sourceTree = "<group>"; };
+		4A79D9095AAC4F598183364F /* Tag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tag.swift; sourceTree = "<group>"; };
+		8D18386251EB4C7D9D05849F /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		D9D11BDB80CD43F9831AD503 /* KeywiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeywiApp.swift; sourceTree = "<group>"; };
+		55481448B30E431BA86E1EBD /* DataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataSeeder.swift; sourceTree = "<group>"; };
+		867D58C5E6FE4BA2AC879F77 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		E046EFB639EB46C196D0E7CB /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
+		660F8C91A0E143C5856060DA /* MockRankingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockRankingService.swift; sourceTree = "<group>"; };
+		615632E5A661428296F08509 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		BF54C0E95B6E42FC8ED4CA45 /* RankingServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankingServiceProtocol.swift; sourceTree = "<group>"; };
+		DE6292C9A47F41168A2E0B41 /* TrackingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingService.swift; sourceTree = "<group>"; };
+		541F33815DD34C2481B88A45 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2443A8739B4A464C9AD14DFB /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		F64AB862E28E487DBBE9FC3B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-		DA16172C16A24ABC84132B8E /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
-		DB862B371D704691BAC0FD7B /* Embed Foundation Extensions */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (135C34E1F4A640BA91B8A5F1 /* KeywiWidget.appex in Embed Foundation Extensions */, ); name = "Embed Foundation Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+		A532E734B1D04278BC582EE1 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		0594DC80BCF24B05A928F474 /* Embed Foundation Extensions */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (CC4873A5F77F43E99709D418 /* KeywiWidget.appex in Embed Foundation Extensions */, ); name = "Embed Foundation Extensions"; runOnlyForDeploymentPostprocessing = 0; };
 /* Begin PBXGroup section */
-		FD247A963CA542C38AE834B7 /* Settings */ = {
+		74F51043A6C14D588FEC30E3 /* Dashboard */ = {
 			isa = PBXGroup;
 			children = (
-				6B6EDB03FA894E34856AB900 /* SettingsView.swift */,
-			);
-			path = Settings;
-			sourceTree = "<group>";
-		};
-		5F4069C0F69445BB96E27FE8 /* Projects */ = {
-			isa = PBXGroup;
-			children = (
-				14E122B32DD94212B199D750 /* ProjectListView.swift */,
-			);
-			path = Projects;
-			sourceTree = "<group>";
-		};
-		D5FC0709F26C4CB2B9EAB772 /* Dashboard */ = {
-			isa = PBXGroup;
-			children = (
-				AA48E7F960E045088FA1324E /* DashboardView.swift */,
+				0972C4C24EB843F2B281FF1C /* DashboardView.swift */,
 			);
 			path = Dashboard;
 			sourceTree = "<group>";
 		};
-		E110778C86424EDBAEA691A6 /* Keywords */ = {
+		DA996806026049D3B3296ECC /* Automation */ = {
 			isa = PBXGroup;
 			children = (
-				84B2243A03C14C57AE7B85E8 /* AddKeywordView.swift */,
-				11DF5EC4FF7E4CEDB9E16262 /* KeywordDetailView.swift */,
-				E005877E330E4F2BBD4CFC65 /* KeywordListView.swift */,
+				0BEBA7E47EC94F6AB339027E /* LiveActivityView.swift */,
 			);
-			path = Keywords;
+			path = Automation;
 			sourceTree = "<group>";
 		};
-		7604EEB6C9C94164B6DBBBF3 /* Charts */ = {
+		AACEE8688706405D8AED5266 /* Research */ = {
 			isa = PBXGroup;
 			children = (
-				349119C4E8BA4A7BAF91958F /* ChartViews.swift */,
-			);
-			path = Charts;
-			sourceTree = "<group>";
-		};
-		B3871531732849ECACC8EC19 /* Onboarding */ = {
-			isa = PBXGroup;
-			children = (
-				7C428205B052463CAA5475F2 /* OnboardingView.swift */,
-			);
-			path = Onboarding;
-			sourceTree = "<group>";
-		};
-		3E7A018C5D064F23A35290ED /* Research */ = {
-			isa = PBXGroup;
-			children = (
-				2FCD41C2DE3D45D5982DD748 /* ResearchView.swift */,
+				204FFF69B191410BA71508C5 /* CompetitorGapView.swift */,
+				1265A5E3EFC34F71A560EA1F /* ContentBriefView.swift */,
+				B095B90E92214E4F8F4BFD38 /* ResearchView.swift */,
 			);
 			path = Research;
 			sourceTree = "<group>";
 		};
-		122EBC2889F447B29CA6F429 /* Extensions */ = {
+		0A195478F6D6478583B27290 /* Onboarding */ = {
 			isa = PBXGroup;
 			children = (
-				18BCAFDDB7F042A7906B33F9 /* Extensions.swift */,
+				55C10A291F5C40F5B14493D7 /* OnboardingView.swift */,
 			);
-			path = Extensions;
+			path = Onboarding;
 			sourceTree = "<group>";
 		};
-		88C1897EB11A4C6883C3CAA0 /* Services */ = {
+		71E4B7D6BCC941178F20CE87 /* Projects */ = {
 			isa = PBXGroup;
 			children = (
-				63DD7C240DE84C0BB87B0D91 /* DataSeeder.swift */,
-				D880DF0C73464E4A87FA2075 /* ExportService.swift */,
-				AA1E705AF4D240CD991508D1 /* HapticService.swift */,
-				54964143AB20477A82ADA978 /* MockRankingService.swift */,
-				0A112C5CC827452589CC44DF /* NotificationService.swift */,
-				7D3A3DBEE87143C79B58AE06 /* RankingServiceProtocol.swift */,
-				95B9FC2B1F5B4F649F13DB4C /* TrackingService.swift */,
+				BFE36BDC1DCF460790678E75 /* ProjectListView.swift */,
 			);
-			path = Services;
+			path = Projects;
 			sourceTree = "<group>";
 		};
-		64D42F4CA96B4285959C8702 /* Components */ = {
+		8AEB9716508244839343E041 /* Reports */ = {
 			isa = PBXGroup;
 			children = (
-				8BB767F5107E4E1DA4A5B163 /* SharedComponents.swift */,
+				1DA1719E9DC14A3D96D6BC6C /* ReportsView.swift */,
 			);
-			path = Components;
+			path = Reports;
 			sourceTree = "<group>";
 		};
-		9F7E956AF2DD47ABAF3FEE5F /* Models */ = {
+		15933923F9C6410BB384DF88 /* Settings */ = {
 			isa = PBXGroup;
 			children = (
-				6BAE049F42C848CC93C4E142 /* Competitor.swift */,
-				7B5B1FE23E2344D5891EBDA0 /* Keyword.swift */,
-				5F7AD9AAA8EC4BE291CFCCD0 /* Project.swift */,
-				7B266E59521042F0B8813138 /* RankingRecord.swift */,
-				373D9B6F525749C38CA2664F /* ResearchIdea.swift */,
-				1733E1264EF84694B082DA82 /* Tag.swift */,
+				A56E4B9C74224DFFA9C651BB /* SettingsView.swift */,
 			);
-			path = Models;
+			path = Settings;
 			sourceTree = "<group>";
 		};
-		DC261DAA6E3546F4ACACB0E4 /* Views */ = {
+		CB1F7478319B4161A8C0807A /* Keywords */ = {
 			isa = PBXGroup;
 			children = (
-				7604EEB6C9C94164B6DBBBF3 /* Charts */,
-				D5FC0709F26C4CB2B9EAB772 /* Dashboard */,
-				E110778C86424EDBAEA691A6 /* Keywords */,
-				B3871531732849ECACC8EC19 /* Onboarding */,
-				5F4069C0F69445BB96E27FE8 /* Projects */,
-				3E7A018C5D064F23A35290ED /* Research */,
-				FD247A963CA542C38AE834B7 /* Settings */,
-				F218245C23744483AA53D295 /* MainTabView.swift */,
+				96AB9A5D16D941A78FCC16B9 /* AddKeywordView.swift */,
+				E460BAAA97914C1383A386A3 /* KeywordDetailView.swift */,
+				B7672A7B1B4B44CAA9A135FF /* KeywordListView.swift */,
+			);
+			path = Keywords;
+			sourceTree = "<group>";
+		};
+		11E64449D8E84723812AE9C5 /* Charts */ = {
+			isa = PBXGroup;
+			children = (
+				8347C28D3AE844AE9BF4F90B /* ChartViews.swift */,
+			);
+			path = Charts;
+			sourceTree = "<group>";
+		};
+		CB7880C9BC9C4254AFD21D9A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DA996806026049D3B3296ECC /* Automation */,
+				11E64449D8E84723812AE9C5 /* Charts */,
+				74F51043A6C14D588FEC30E3 /* Dashboard */,
+				CB1F7478319B4161A8C0807A /* Keywords */,
+				0A195478F6D6478583B27290 /* Onboarding */,
+				71E4B7D6BCC941178F20CE87 /* Projects */,
+				8AEB9716508244839343E041 /* Reports */,
+				AACEE8688706405D8AED5266 /* Research */,
+				15933923F9C6410BB384DF88 /* Settings */,
+				B5619D52C22E44A185EBD062 /* MainTabView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
 		};
-		D6D8F0A4750945CEB50BA13B /* App */ = {
+		9FE4C53F6C094FE5A1EC8A8C /* Extensions */ = {
 			isa = PBXGroup;
 			children = (
-				2ADC48E28EC846428A8B1422 /* AppState.swift */,
-				C310BEE40F0340DA9541DBC5 /* KeywiApp.swift */,
+				5DA151BC1DA44B57B51F2447 /* Extensions.swift */,
 			);
-			path = App;
+			path = Extensions;
 			sourceTree = "<group>";
 		};
-		837AE363B1194ADDAB1E7D75 /* Theme */ = {
+		8DB83C772243442DB2186AAD /* Components */ = {
 			isa = PBXGroup;
 			children = (
-				14436FAC20E544B083DC3355 /* KeywiTheme.swift */,
+				97820E22D485494E807A8CFC /* SharedComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		C605A751E6184478BA0CDDC4 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				9CE5BC4816F54718B3C385A1 /* KeywiTheme.swift */,
 			);
 			path = Theme;
 			sourceTree = "<group>";
 		};
-		F317F6621A0145A2987880B7 /* Keywi */ = {
+		58CCE026E0A742108AF7F027 /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				D6D8F0A4750945CEB50BA13B /* App */,
-				64D42F4CA96B4285959C8702 /* Components */,
-				122EBC2889F447B29CA6F429 /* Extensions */,
-				9F7E956AF2DD47ABAF3FEE5F /* Models */,
-				88C1897EB11A4C6883C3CAA0 /* Services */,
-				837AE363B1194ADDAB1E7D75 /* Theme */,
-				DC261DAA6E3546F4ACACB0E4 /* Views */,
+				55481448B30E431BA86E1EBD /* DataSeeder.swift */,
+				867D58C5E6FE4BA2AC879F77 /* ExportService.swift */,
+				E046EFB639EB46C196D0E7CB /* HapticService.swift */,
+				660F8C91A0E143C5856060DA /* MockRankingService.swift */,
+				615632E5A661428296F08509 /* NotificationService.swift */,
+				BF54C0E95B6E42FC8ED4CA45 /* RankingServiceProtocol.swift */,
+				DE6292C9A47F41168A2E0B41 /* TrackingService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		64521231C48947798264C380 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8D18386251EB4C7D9D05849F /* AppState.swift */,
+				D9D11BDB80CD43F9831AD503 /* KeywiApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9DA7F0EBF75D451C9ED77EB0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				449A7AAD7F44472BBE67C77F /* Competitor.swift */,
+				B6884561CDDC4AE9AB26C1FB /* Keyword.swift */,
+				D32442E2C42848CAB1D638C5 /* Project.swift */,
+				665783F6D68242CB90144C49 /* RankingRecord.swift */,
+				2D053C7F2D03466DB512A309 /* ResearchIdea.swift */,
+				4A79D9095AAC4F598183364F /* Tag.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1940D71943A845B7B34F706F /* Keywi */ = {
+			isa = PBXGroup;
+			children = (
+				64521231C48947798264C380 /* App */,
+				8DB83C772243442DB2186AAD /* Components */,
+				9FE4C53F6C094FE5A1EC8A8C /* Extensions */,
+				9DA7F0EBF75D451C9ED77EB0 /* Models */,
+				58CCE026E0A742108AF7F027 /* Services */,
+				C605A751E6184478BA0CDDC4 /* Theme */,
+				CB7880C9BC9C4254AFD21D9A /* Views */,
 			);
 			path = Keywi;
 			sourceTree = "<group>";
 		};
-		EC4EBC88308E49A69B39F1AE /* KeywiWidget */ = {
+		382A41F2E10A4329B97AC4C1 /* KeywiWidget */ = {
 			isa = PBXGroup;
 			children = (
-				88F37F95D65D47EF86FA973A /* KeywiWidget.swift */,
+				DD2E05A7334F4E39BC2524A1 /* KeywiWidget.swift */,
 			);
 			path = KeywiWidget;
 			sourceTree = "<group>";
 		};
-		CC4BB06D56264654BFF2CACA = {
+		94E729988B8148D2B63CF21A = {
 			isa = PBXGroup;
 			children = (
-				F317F6621A0145A2987880B7 /* Keywi */,
-				EC4EBC88308E49A69B39F1AE /* KeywiWidget */,
-				FDEAB1497C7741C7A1F87081 /* Products */,
+				1940D71943A845B7B34F706F /* Keywi */,
+				382A41F2E10A4329B97AC4C1 /* KeywiWidget */,
+				BBA831B1464843F6BC170785 /* Products */,
 			);
 			sourceTree = "<group>";
 		}};
-		FDEAB1497C7741C7A1F87081 /* Products */ = {
+		BBA831B1464843F6BC170785 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				30072FCE45CF4FCEBB7E803E /* Keywi.app */,
-				AD2D9F7E2A12429C9B942834 /* KeywiWidget.appex */,
+				3A5F77C27CF7493F87658439 /* Keywi.app */,
+				C822BAD8DB0A4AE7A30B0FB9 /* KeywiWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 /* Begin PBXNativeTarget section */
-		ACBEE57BEC6F4D2DB40523DA /* Keywi */ = {isa = PBXNativeTarget; buildConfigurationList = 2F5AA43546D74A60A0718F96; buildPhases = (78A64F2F2B1F4FEEB0C58403, DA16172C16A24ABC84132B8E, 9D0937D7AB8741A1B7F9E282, DB862B371D704691BAC0FD7B); buildRules = (); dependencies = (); name = Keywi; productName = Keywi; productReference = 30072FCE45CF4FCEBB7E803E; productType = "com.apple.product-type.application"; };
-		C6C9DD7F16AD437E8DEC76F6 /* KeywiWidget */ = {isa = PBXNativeTarget; buildConfigurationList = A2FD4F4071D648819F3181DC; buildPhases = (9BC0F854DCDD41108DE008F6); buildRules = (); dependencies = (); name = KeywiWidget; productName = KeywiWidget; productReference = AD2D9F7E2A12429C9B942834; productType = "com.apple.product-type.app-extension"; };
+		FC2347E687EB450BAB3721DF /* Keywi */ = {isa = PBXNativeTarget; buildConfigurationList = CE473EC9399042BCADF45FF7; buildPhases = (06157C875EA24665B2D7AC10, A532E734B1D04278BC582EE1, 9B874AE7775B4F3FB26763ED, 0594DC80BCF24B05A928F474); buildRules = (); dependencies = (); name = Keywi; productName = Keywi; productReference = 3A5F77C27CF7493F87658439; productType = "com.apple.product-type.application"; };
+		792B25EADFAC422D80AA1D72 /* KeywiWidget */ = {isa = PBXNativeTarget; buildConfigurationList = D7ADF191F45345E9A6094064; buildPhases = (8CAF925C438447719B01C1EE); buildRules = (); dependencies = (); name = KeywiWidget; productName = KeywiWidget; productReference = C822BAD8DB0A4AE7A30B0FB9; productType = "com.apple.product-type.app-extension"; };
 /* End PBXNativeTarget section */
-		BE3DF76AD47D4EC8A7161A4C /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600;}; buildConfigurationList = A2BF1C287CD34285A76757A6; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, de, Base); mainGroup = CC4BB06D56264654BFF2CACA; productRefGroup = FDEAB1497C7741C7A1F87081; projectDirPath = ""; projectRoot = ""; targets = (ACBEE57BEC6F4D2DB40523DA, C6C9DD7F16AD437E8DEC76F6); };
-		9D0937D7AB8741A1B7F9E282 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (30F51C403589421180B35AE1, CC7706A0109946B69D86FF9A, C5BFD6E0CB0A418192C53360); runOnlyForDeploymentPostprocessing = 0; };
-		78A64F2F2B1F4FEEB0C58403 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B86AB1299D8C42ACA642AFAD /* AppState.swift in Sources */, E9501BBE3D4848C598D0D4D9 /* KeywiApp.swift in Sources */, 75CE9B1D47FB4C6EA28C90F4 /* SharedComponents.swift in Sources */, 7C04149C3FFB445BA821B49B /* Extensions.swift in Sources */, 702BB14132A24158BEEED8A0 /* Competitor.swift in Sources */, 951C0AAA779741398FA2C7F3 /* Keyword.swift in Sources */, 9B9FC83966E8470998509E52 /* Project.swift in Sources */, B4C20A4787A14C16BEDE8157 /* RankingRecord.swift in Sources */, DA8F451617914E4FB7B184FB /* ResearchIdea.swift in Sources */, 01AA3993833B45A7A815E7D3 /* Tag.swift in Sources */, 116562D06903426CBF16494A /* DataSeeder.swift in Sources */, 9D57D0BD115F42D5AFE95EB0 /* ExportService.swift in Sources */, 04D2C7EB37B84DE8A57D2785 /* HapticService.swift in Sources */, F6926D1026984D0A93814840 /* MockRankingService.swift in Sources */, 676355816189441C951482D2 /* NotificationService.swift in Sources */, CF4911160B4542E6BA63EB8D /* RankingServiceProtocol.swift in Sources */, ED5CA55663A346CC9478B0A1 /* TrackingService.swift in Sources */, 7A934848501747CFA50B38C3 /* KeywiTheme.swift in Sources */, 2122DC61BDBC414994A2B3FB /* ChartViews.swift in Sources */, 8696B7D2F1C640F598E41E8F /* DashboardView.swift in Sources */, 81A5DF96A62940BFABA27955 /* AddKeywordView.swift in Sources */, 4EEB237C47E646BB83E32C25 /* KeywordDetailView.swift in Sources */, 7606A265DF254F77B3FE9016 /* KeywordListView.swift in Sources */, 9870BC5A3148420ABC20F9F6 /* MainTabView.swift in Sources */, B3C8D8B8C5A94B258F86A625 /* OnboardingView.swift in Sources */, E55A0A2BBA984B6AAB3A3E95 /* ProjectListView.swift in Sources */, 8A3BBEB6FD3E43CABED28821 /* ResearchView.swift in Sources */, 757445AFF04C42B79A20AB2C /* SettingsView.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
-		9BC0F854DCDD41108DE008F6 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (4F7FAD6F4E654DE8ABF67351 /* KeywiWidget.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
-		7C4AE153F0D942A5948B533C /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; SWIFT_OPTIMIZATION_LEVEL = "-Onone";}; name = Debug;};
-		AC0434E433594E4984173645 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; SWIFT_COMPILATION_MODE = wholemodule;}; name = Release;};
-		EBA6185C5B1D44558B958751 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Keywi/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = Keywi; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0.0; PRODUCT_BUNDLE_IDENTIFIER = app.keywi.ios; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug;};
-		5663A82A7DB84C888B747F7D /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Keywi/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = Keywi; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0.0; PRODUCT_BUNDLE_IDENTIFIER = app.keywi.ios; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release;};
-		AF3B5878F4E2422CB676A0F0 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = KeywiWidget; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"); MARKETING_VERSION = 1.0.0; PRODUCT_BUNDLE_IDENTIFIER = app.keywi.ios.widget; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SKIP_INSTALL = YES; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug;};
-		B8CD92BD129D483491C8303A /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = KeywiWidget; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"); MARKETING_VERSION = 1.0.0; PRODUCT_BUNDLE_IDENTIFIER = app.keywi.ios.widget; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SKIP_INSTALL = YES; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release;};
-		A2BF1C287CD34285A76757A6 = {isa = XCConfigurationList; buildConfigurations = (7C4AE153F0D942A5948B533C, AC0434E433594E4984173645); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
-		2F5AA43546D74A60A0718F96 = {isa = XCConfigurationList; buildConfigurations = (EBA6185C5B1D44558B958751, 5663A82A7DB84C888B747F7D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
-		A2FD4F4071D648819F3181DC = {isa = XCConfigurationList; buildConfigurations = (AF3B5878F4E2422CB676A0F0, B8CD92BD129D483491C8303A); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		002359B291144E378298D2F7 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600;}; buildConfigurationList = 86CC0A894A6642DCA93DAA85; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, de, Base); mainGroup = 94E729988B8148D2B63CF21A; productRefGroup = BBA831B1464843F6BC170785; projectDirPath = ""; projectRoot = ""; targets = (FC2347E687EB450BAB3721DF, 792B25EADFAC422D80AA1D72); };
+		9B874AE7775B4F3FB26763ED /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A7D4FC93782A49979A1A724A, 7D974E8414074946AABD2A53, 3ACC5DA810F141459E7DDB68); runOnlyForDeploymentPostprocessing = 0; };
+		06157C875EA24665B2D7AC10 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (0E296A381E264654B3A0FB64 /* AppState.swift in Sources */, B888188E03CF4C2194158122 /* KeywiApp.swift in Sources */, 455A3873395E4F9ABBDBE11B /* SharedComponents.swift in Sources */, CC2E8B92512047A8AB902108 /* Extensions.swift in Sources */, FEDBE6189F834E748EE2C785 /* Competitor.swift in Sources */, 4E0848CF4C0A4FD8B0004FB4 /* Keyword.swift in Sources */, 1688D68EEBB846808C05F10C /* Project.swift in Sources */, DAA7D9C4AECE405CB6FA4841 /* RankingRecord.swift in Sources */, A2A19746C61B4B7F861DF6B3 /* ResearchIdea.swift in Sources */, A5AFEB72F20042419F864A1C /* Tag.swift in Sources */, 2A3878A186574CA6BA9DD184 /* DataSeeder.swift in Sources */, 5309D24D20A74883A7F2CD39 /* ExportService.swift in Sources */, 944E10F315174FDAAA902845 /* HapticService.swift in Sources */, 08F6EC2B17DC492F86D61D97 /* MockRankingService.swift in Sources */, C77330202B344FCEB9AAF821 /* NotificationService.swift in Sources */, 8F4C8AC6BCC94BB2B4EC0753 /* RankingServiceProtocol.swift in Sources */, 8A64EBBBF91E4B08A50EE179 /* TrackingService.swift in Sources */, 8827FBABCB15423A9DFF4903 /* KeywiTheme.swift in Sources */, E5C401F13D08442FAE738C03 /* LiveActivityView.swift in Sources */, 8DE805720ED64E5DAEC729A5 /* ChartViews.swift in Sources */, EC5E026CB7824780B9EE2125 /* DashboardView.swift in Sources */, 1C77C61826F046F4967EEE62 /* AddKeywordView.swift in Sources */, 5F81396E3B4B4E20AAB3996B /* KeywordDetailView.swift in Sources */, F14365B1E64A4196827DEE71 /* KeywordListView.swift in Sources */, A8B4B014CB3D40F0B20EF74B /* MainTabView.swift in Sources */, 60E11763E4714671966E851D /* OnboardingView.swift in Sources */, 90173A3DE7B64BB1AEF2FB31 /* ProjectListView.swift in Sources */, EC8C85987EEA4037AE010EC2 /* ReportsView.swift in Sources */, D6DF0E8A5D784957BE67F92A /* CompetitorGapView.swift in Sources */, 6CD89D170D1C4932B5C748FA /* ContentBriefView.swift in Sources */, 3D707EF0CEC24BE592479B96 /* ResearchView.swift in Sources */, 49762E4847E34B63B0AF1287 /* SettingsView.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+		8CAF925C438447719B01C1EE /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (ABD34EE2729E42CDA1494BDA /* KeywiWidget.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+		79A578FE08B7402C8DAEF316 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; SWIFT_OPTIMIZATION_LEVEL = "-Onone";}; name = Debug;};
+		300684984FF3493FABCA4F8E /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; SWIFT_COMPILATION_MODE = wholemodule;}; name = Release;};
+		3025C0B279A7490297183CBA /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Keywi/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = Keywi; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0.0; PRODUCT_BUNDLE_IDENTIFIER = app.keywi.ios; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug;};
+		99D702F73CBF438E858FC035 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Keywi/Info.plist; INFOPLIST_KEY_CFBundleDisplayName = Keywi; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0.0; PRODUCT_BUNDLE_IDENTIFIER = app.keywi.ios; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_STRICT_CONCURRENCY = complete; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release;};
+		76BAB2E69BC2416DB6FF30A8 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = KeywiWidget; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"); MARKETING_VERSION = 1.0.0; PRODUCT_BUNDLE_IDENTIFIER = app.keywi.ios.widget; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SKIP_INSTALL = YES; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug;};
+		1E1C1118594C4E939FAE12E3 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = KeywiWidget; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"); MARKETING_VERSION = 1.0.0; PRODUCT_BUNDLE_IDENTIFIER = app.keywi.ios.widget; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SKIP_INSTALL = YES; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release;};
+		86CC0A894A6642DCA93DAA85 = {isa = XCConfigurationList; buildConfigurations = (79A578FE08B7402C8DAEF316, 300684984FF3493FABCA4F8E); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		CE473EC9399042BCADF45FF7 = {isa = XCConfigurationList; buildConfigurations = (3025C0B279A7490297183CBA, 99D702F73CBF438E858FC035); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		D7ADF191F45345E9A6094064 = {isa = XCConfigurationList; buildConfigurations = (76BAB2E69BC2416DB6FF30A8, 1E1C1118594C4E939FAE12E3); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
 	};
-	rootObject = BE3DF76AD47D4EC8A7161A4C;
+	rootObject = 002359B291144E378298D2F7;
 }

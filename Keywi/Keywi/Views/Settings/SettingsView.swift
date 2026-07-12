@@ -98,11 +98,23 @@ struct SettingsView: View {
             }
             .tint(KeywiTheme.accent)
             .disabled(!notificationsEnabled)
+
+            NavigationLink {
+                LiveActivitySettingsView()
+            } label: {
+                Label("liveActivity.title", systemImage: "livephoto")
+            }
         }
     }
 
     private var dataSection: some View {
         Section("settings.data") {
+            NavigationLink {
+                ReportsView()
+            } label: {
+                Label("reports.title", systemImage: "doc.richtext")
+            }
+
             NavigationLink {
                 ExportDataView()
             } label: {
